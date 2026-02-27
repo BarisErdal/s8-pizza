@@ -1,0 +1,665 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+
+   RESET CSS
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* end of reset ------------------------------------------*/
+
+:root {
+  --sari: #fdc913;
+  --bej: #faf7f2;
+  --kirmizi: #ce2829;
+  --koyu-gri: #292929;
+  --acik-gri: #5f5f5f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: var(--kirmizi);
+  height: 12.9375rem;
+  display: flex;
+  justify-content: center;
+}
+
+.header img {
+  margin-top: 4.155625rem;
+  margin-bottom: 5.92rem;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 31px;
+}
+
+.form {
+  width: 33.25rem;
+  max-width: 100%;
+}
+
+.form h2 {
+  font-family: 'Barlow';
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 22px;
+  leading-trim: NONE;
+  line-height: 29.44px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.rating {
+  display: flex;
+  justify-content: space-between;
+}
+
+.rating p {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 29px;
+}
+
+.rating p:first-child {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 37px;
+
+  color: var(--koyu-gri);
+}
+
+.desc {
+  height: 173px;
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--acik-gri);
+  line-height: 1.8rem;
+  margin-bottom: 2.5rem;
+  margin-top: 1.125rem;
+}
+.sizesAndThickness {
+  width: 26.7425rem;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.sizes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.sizes label {
+  font-family: Barlow;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 1rem;
+  leading-trim: NONE;
+  line-height: 2rem;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.form-container h3 {
+  font-family: Barlow;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 1.25rem;
+  line-height: 24.76px;
+}
+
+.ek-malzemeler p {
+  margin-bottom: 2.5rem;
+}
+
+.ek-malzemeler {
+  margin-bottom: 2.5rem;
+}
+
+.checkbox-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 11px;
+}
+
+.siparis-notu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-bottom: 50px;
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--acik-gri);
+}
+
+.siparis-notu input {
+  border: 1px solid var(--acik-gri);
+
+  /* Siparişine eklemek istediğin bir not var mı? */
+
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 53px;
+  /* or 400% */
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.siparis-notu textarea {
+  width: 100%;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.75rem;
+  resize: vertical;
+}
+
+.buttons {
+  display: flex;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 1rem;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.buttons p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.5625rem;
+  width: 3.5625rem;
+  text-align: center;
+
+  border: 1px solid #d9d9d9;
+}
+
+/*-----sipariş toplamı-----------*/
+.siparis-toplami {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10.8148125rem;
+}
+
+.siparis-toplami button {
+  background-color: var(--sari);
+  height: 3.5625rem;
+  width: 3.5625rem;
+  border-style: none;
+}
+
+.buttons button:first-child {
+  border-radius: 0.375rem 0 0 0.375rem;
+}
+
+.buttons button:last-child {
+  border-radius: 0 0.375rem 0.375rem 0;
+}
+
+.s-toplami {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 15.9375rem;
+  width: 21.875rem;
+  max-width: 100%;
+}
+
+.s-toplami button {
+  font-weight: 700;
+  font-style: Bold;
+  width: 21.875rem;
+  max-width: 100%;
+  border-radius: 0.375rem;
+  background-color: var(--sari);
+  min-height: 3.5625rem;
+  color: var(--koyu-gri);
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    margin-top: 1rem;
+    padding: 0 1rem 2rem;
+  }
+
+  .form {
+    width: 100%;
+  }
+
+  .rating {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  .desc {
+    height: auto;
+  }
+
+  .sizesAndThickness {
+    width: 100%;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .thickness select {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .checkbox-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 0.75rem;
+  }
+
+  .checkbox-container label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 36px;
+  }
+
+  .siparis-notu {
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .form > div:last-child {
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .buttons {
+    justify-content: flex-start;
+  }
+
+  .s-toplami {
+    width: 100%;
+    min-width: 0;
+  }
+}
+/*---------------HOMEPAGE---------*/
+
+.home-page {
+  background-image: url('./images/iteration-1-images/home-banner.png');
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.25rem;
+}
+
+.home-page h1 {
+  font-family: 'Roboto Condensed';
+  font-weight: 300;
+  font-style: Light;
+  font-size: clamp(2rem, 7vw, 5.375rem);
+  leading-trim: NONE;
+  line-height: 1.08;
+  letter-spacing: 1.5px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: white;
+}
+.home-container {
+  color: black;
+
+  width: min(892px, 100%);
+  min-height: 376px;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 clamp(1rem, 6vw, 6.25rem);
+  gap: 1.25rem;
+}
+
+.home-container img {
+  width: min(361px, 85%);
+  height: auto;
+  margin-bottom: 0;
+}
+
+.home-container a {
+  font-family: 'Barlow', sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  color: #292929;
+  text-decoration: none;
+  background-color: var(--sari);
+  border-radius: 50px;
+  width: 12rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+/*-----------------------ORDERED PAGE------------------*/
+
+.ordered-page {
+  background-color: var(--kirmizi);
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.ordered-page p {
+  font-family: 'Roboto Condensed';
+  font-weight: 300;
+  font-style: Light;
+  font-size: clamp(2rem, 7vw, 5.375rem);
+  leading-trim: NONE;
+  line-height: 1.08;
+  letter-spacing: 1.5px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: white;
+  width: min(724px, 100%);
+  min-height: 195px;
+  margin-top: 0;
+}
+.ordered-page img {
+  width: min(362px, 80%);
+  height: auto;
+  margin-top: 0;
+}
+
+/*--------------MOBİL----------------------*/
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .header {
+    height: auto;
+    padding: 1.5rem 0;
+  }
+
+  .header img {
+    margin: 0;
+    width: 150px;
+  }
+
+  .form-container {
+    margin-top: 1rem;
+    padding: 0 1rem;
+  }
+
+  .form {
+    width: 100%;
+  }
+
+  .form h2 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .rating {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .rating p:first-child {
+    font-size: 1.4rem;
+  }
+
+  .desc {
+    height: auto;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .sizesAndThickness {
+    width: 100%;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .checkbox-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .siparis-notu input {
+    line-height: normal;
+    padding: 0.75rem;
+  }
+
+  .siparis-notu textarea {
+    font-size: 0.95rem;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .siparis-toplamı {
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .s-toplami {
+    width: 100%;
+  }
+
+  .s-toplami button {
+    width: 100%;
+  }
+
+  .home-page {
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 1rem;
+  }
+
+  .home-container {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin-top: 0;
+    padding: 0 1rem;
+    gap: 1rem;
+  }
+
+  .home-page h1 {
+    font-size: clamp(1.8rem, 9vw, 2.25rem);
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+  }
+
+  .home-container img {
+    width: min(220px, 75%);
+    margin-bottom: 0.5rem;
+  }
+
+  .home-container a {
+    width: min(12rem, 100%);
+  }
+
+  .ordered-page p {
+    font-size: clamp(1.9rem, 9vw, 2.25rem);
+    line-height: 1.2;
+    width: 100%;
+    min-height: 0;
+    margin-top: 0;
+    padding: 0 1rem;
+    letter-spacing: 0.5px;
+  }
+
+  .ordered-page img {
+    width: min(220px, 70%);
+    margin-top: 0;
+  }
+
+  .siparis-toplamı {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .buttons {
+    align-self: center;
+  }
+}
