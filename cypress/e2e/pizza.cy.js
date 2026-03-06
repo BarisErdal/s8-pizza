@@ -4,12 +4,12 @@
     cy.contains('ACIKTIM').click();
   });
 
-  it('inputa metin girer', () => {
+  it('İsim alanına metin girilebiliyor mu?', () => {
     cy.get('[data-cy="name-input"]').type('Ali');
     cy.get('[data-cy="name-input"]').should('have.value', 'Ali');
   });
 
-  it('birden fazla malzeme secebilir', () => {
+  it('Birden fazla malzeme secebiliyor mu?', () => {
     cy.get('[data-cy^="topping-"]').eq(0).check();
     cy.get('[data-cy^="topping-"]').eq(1).check();
     cy.get('[data-cy^="topping-"]').eq(2).check();
@@ -18,7 +18,7 @@
     cy.get('[data-cy^="topping-"]:checked').should('have.length', 4);
   });
 
-  it('formu gonderir', () => {
+  it('Form reqres.in sitesine gönderilebiliyor mu?', () => {
     cy.intercept('POST', 'https://reqres.in/api/pizza', {
       statusCode: 201,
       body: {

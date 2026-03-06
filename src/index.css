@@ -146,6 +146,13 @@ table {
   box-sizing: border-box;
 }
 
+
+.error {
+  color: var(--kirmizi);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
 .header {
   background-color: var(--kirmizi);
   height: 12.9375rem;
@@ -162,6 +169,7 @@ table {
   display: flex;
   justify-content: center;
   margin-top: 31px;
+  
 }
 
 .form {
@@ -220,6 +228,22 @@ table {
   display: flex;
   justify-content: space-between;
 }
+
+ .thickness  {
+    display: flex;
+    flex-direction: column; 
+    gap: 0.5rem;
+margin-bottom: 2.5rem;
+  }
+
+.thickness h4 {
+   font-family: Barlow;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 1.25rem;
+  line-height: 24.76px;}
+
+
 .sizes {
   display: flex;
   flex-direction: column;
@@ -247,6 +271,10 @@ table {
 
 .ek-malzemeler p {
   margin-bottom: 2.5rem;
+}
+
+.ek-malzemeler h3 {
+  margin-bottom: 1.125rem;
 }
 
 .ek-malzemeler {
@@ -379,6 +407,7 @@ table {
 
   .desc {
     height: auto;
+  
   }
 
   .sizesAndThickness {
@@ -386,6 +415,8 @@ table {
     flex-direction: column;
     gap: 1rem;
   }
+
+ 
 
   .thickness select {
     width: 100%;
@@ -457,7 +488,7 @@ table {
 
   width: min(892px, 100%);
   min-height: 376px;
-  margin-top: 0;
+  margin-top: -25rem;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -470,6 +501,7 @@ table {
   width: min(361px, 85%);
   height: auto;
   margin-bottom: 0;
+  margin-top: 9rem;
 }
 
 .home-container a {
@@ -619,7 +651,7 @@ table {
     width: 100%;
     height: auto;
     min-height: 0;
-    margin-top: 0;
+    margin-top: -4rem;
     padding: 0 1rem;
     gap: 1rem;
   }

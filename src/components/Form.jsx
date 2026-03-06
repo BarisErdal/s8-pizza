@@ -1,6 +1,7 @@
 ﻿import axios from 'axios';
 import { useEffect, useState } from 'react';
 import { useHistory } from 'react-router-dom';
+import "../../src/index.css";
 
 const errorMessages = {
   name: 'En az 3 karakter olmalidir.',
@@ -132,8 +133,7 @@ const Form = () => {
         </div>
 
         <p className="desc">
-          Frontend gelistirme yaparken iyi bir duzen ve dikkat her seyin temelidir.
-          Bu pizza da ayni sekilde dogru secimlerle tamamlanir.
+          Frontent Dev olarak hala position:absolute kullanıyorsan bu çok acı pizza tam sana göre. Pizza, domates, peynir ve genellikle çeşitli diğer malzemelerle kaplanmış, daha sonra geleneksel olarak odun ateşinde bir fırında yüksek sıcaklıkta pişirilen, genellikle yuvarlak, düzleştirilmiş mayalı buğday bazlı hamurdan oluşan İtalyan kökenli lezzetli bir yemektir. . Küçük bir pizzaya bazen pizzetta denir.
         </p>
 
         <div className="sizesAndThickness">
@@ -182,11 +182,12 @@ const Form = () => {
               Buyuk
             </label>
 
-            {errors.size && <p>{errorMessages.size}</p>}
+            {errors.size && <p className='error'>{errorMessages.size}</p>}
           </div>
 
           <div className="thickness">
-            <h4>Hamur Sec *</h4>
+            <h4>Hamur Seç *</h4>
+            
             <select
               name="hamur"
               onChange={handleChange}
@@ -199,13 +200,13 @@ const Form = () => {
               <option value="Normal">Normal</option>
               <option value="Kalin">Kalin</option>
             </select>
-            {errors.thickness && <p>{errorMessages.thickness}</p>}
+            {errors.thickness && <p className='error'>{errorMessages.thickness}</p>}
           </div>
         </div>
 
         <div className="ek-malzemeler">
           <h3>Ek Malzemeler</h3>
-          <p>En fazla 10 malzeme secebilirsin. En az 4 secim zorunlu.</p>
+          
           <div className="checkbox-container">
             {malzemeListesi.map((malzeme, index) => (
               <label key={malzeme}>
@@ -220,7 +221,7 @@ const Form = () => {
               </label>
             ))}
           </div>
-          {errors.checkbox && <p>{errorMessages.checkbox}</p>}
+          {errors.checkbox && <p className='error'>{errorMessages.checkbox}</p>}
         </div>
 
         <div className="siparis-notu">
@@ -236,7 +237,7 @@ const Form = () => {
             minLength={3}
             data-cy="name-input"
           />
-          {errors.name && <p>{errorMessages.name}</p>}
+          {errors.name && <p className='error'>{errorMessages.name}</p>}
 
           <label htmlFor="ozel">Siparis Notu</label>
           <textarea
